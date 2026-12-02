@@ -1,6 +1,6 @@
 # Hej, I'm Eyad
 
-**CEO & AI Consultant** | MSc Finance
+**AI Consultant** | MSc Finance
 
 ## About
 
