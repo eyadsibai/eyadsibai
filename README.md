@@ -3,7 +3,7 @@
   <img width="880" alt="Eyad Sibai. Optimizing Data Powering AI." src="assets/banner-dark.svg#gh-dark-mode-only">
 </p>
 
-<p align="center">I'm Eyad Sibai, an AI consultant and advisor to leadership teams.<br>I help them decide where AI belongs, and I build the systems they can run.</p>
+<p align="center">I'm Eyad Sibai, an AI consultant and advisor to leadership teams.<br>I start from the business problem, and I use data, machine learning, and AI to solve it.</p>
 
 <h2 align="center">How I can help</h2>
 
@@ -11,22 +11,44 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <br>
+      <img width="36" height="36" alt="" src="assets/icon-problem-light.svg#gh-light-mode-only">
+      <img width="36" height="36" alt="" src="assets/icon-problem-dark.svg#gh-dark-mode-only">
+      <br><br>
+      <strong>The business problem</strong>
+      <br><br>
+      The decision you need, and whether data, machine learning, or AI is how to make it.
+      <br><br>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <br>
       <img width="36" height="36" alt="" src="assets/icon-roadmap-light.svg#gh-light-mode-only">
       <img width="36" height="36" alt="" src="assets/icon-roadmap-dark.svg#gh-dark-mode-only">
       <br><br>
       <strong>AI strategy and roadmap</strong>
       <br><br>
-      I help you decide where AI changes the business, what to do first, and what can wait.
+      Where that work changes the business, what to do first, and what can wait.
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <br>
+      <img width="36" height="36" alt="" src="assets/icon-ml-light.svg#gh-light-mode-only">
+      <img width="36" height="36" alt="" src="assets/icon-ml-dark.svg#gh-dark-mode-only">
+      <br><br>
+      <strong>Machine learning</strong>
+      <br><br>
+      Predictive models and forecasts in production, built for a specific business decision.
       <br><br>
     </td>
     <td align="center" width="50%" valign="top">
       <br>
-      <img width="36" height="36" alt="" src="assets/icon-production-light.svg#gh-light-mode-only">
-      <img width="36" height="36" alt="" src="assets/icon-production-dark.svg#gh-dark-mode-only">
+      <img width="36" height="36" alt="" src="assets/icon-engineering-light.svg#gh-light-mode-only">
+      <img width="36" height="36" alt="" src="assets/icon-engineering-dark.svg#gh-dark-mode-only">
       <br><br>
-      <strong>Generative AI, from pilot to production</strong>
+      <strong>AI engineering</strong>
       <br><br>
-      I bring agents, retrieval, and applied language models into daily work.
+      Agents, retrieval, and language models in production, with evaluation and MLOps to keep them reliable.
       <br><br>
     </td>
   </tr>
@@ -36,9 +58,9 @@
       <img width="36" height="36" alt="" src="assets/icon-platform-light.svg#gh-light-mode-only">
       <img width="36" height="36" alt="" src="assets/icon-platform-dark.svg#gh-dark-mode-only">
       <br><br>
-      <strong>Data platform foundations</strong>
+      <strong>Data platforms</strong>
       <br><br>
-      I build the pipelines and cloud infrastructure your teams can trust.
+      Pipelines and cloud infrastructure your teams can trust.
       <br><br>
     </td>
     <td align="center" width="50%" valign="top">
@@ -48,7 +70,7 @@
       <br><br>
       <strong>AI governance</strong>
       <br><br>
-      I put ownership, risk, and controls in place so AI use stays accountable.
+      Ownership, risk, and controls so the use of AI stays accountable.
       <br><br>
     </td>
   </tr>
