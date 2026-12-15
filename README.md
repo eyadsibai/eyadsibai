@@ -1,9 +1,9 @@
 <p align="center">
-  <img width="880" alt="Eyad Sibai. I help leadership teams decide where AI belongs, and build the systems they can run." src="assets/banner-light.svg#gh-light-mode-only">
-  <img width="880" alt="Eyad Sibai. I help leadership teams decide where AI belongs, and build the systems they can run." src="assets/banner-dark.svg#gh-dark-mode-only">
+  <img width="880" alt="Eyad Sibai. Optimizing Data Powering AI." src="assets/banner-light.svg#gh-light-mode-only">
+  <img width="880" alt="Eyad Sibai. Optimizing Data Powering AI." src="assets/banner-dark.svg#gh-dark-mode-only">
 </p>
 
-<p align="center">I'm Eyad Sibai, an AI consultant and advisor to leadership teams.</p>
+<p align="center">I'm Eyad Sibai, an AI consultant and advisor to leadership teams.<br>I help them decide where AI belongs, and I build the systems they can run.</p>
 
 <h2 align="center">How I can help</h2>
 
