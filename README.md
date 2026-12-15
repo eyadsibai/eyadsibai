@@ -1,31 +1,71 @@
-# Hej, I'm Eyad
+<p align="center">
+  <img width="880" alt="Eyad Sibai. I help leadership teams decide where AI belongs, and build the systems they can run." src="assets/banner-light.svg#gh-light-mode-only">
+  <img width="880" alt="Eyad Sibai. I help leadership teams decide where AI belongs, and build the systems they can run." src="assets/banner-dark.svg#gh-dark-mode-only">
+</p>
 
-**AI Consultant** | MSc Finance
+<p align="center">I'm Eyad Sibai, an AI consultant and advisor to leadership teams.</p>
 
-## About
+<h2 align="center">How I can help</h2>
 
-I lead an AI consulting practice helping organizations leverage artificial intelligence, machine learning, and generative AI to drive business value. With a background in finance and deep technical expertise, I bridge the gap between cutting-edge AI capabilities and real-world business applications.
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <br>
+      <img width="36" height="36" alt="" src="assets/icon-roadmap-light.svg#gh-light-mode-only">
+      <img width="36" height="36" alt="" src="assets/icon-roadmap-dark.svg#gh-dark-mode-only">
+      <br><br>
+      <strong>AI strategy and roadmap</strong>
+      <br><br>
+      I help you decide where AI changes the business, what to do first, and what can wait.
+      <br><br>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <br>
+      <img width="36" height="36" alt="" src="assets/icon-production-light.svg#gh-light-mode-only">
+      <img width="36" height="36" alt="" src="assets/icon-production-dark.svg#gh-dark-mode-only">
+      <br><br>
+      <strong>Generative AI, from pilot to production</strong>
+      <br><br>
+      I bring agents, retrieval, and applied language models into daily work.
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <br>
+      <img width="36" height="36" alt="" src="assets/icon-platform-light.svg#gh-light-mode-only">
+      <img width="36" height="36" alt="" src="assets/icon-platform-dark.svg#gh-dark-mode-only">
+      <br><br>
+      <strong>Data platform foundations</strong>
+      <br><br>
+      I build the pipelines and cloud infrastructure your teams can trust.
+      <br><br>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <br>
+      <img width="36" height="36" alt="" src="assets/icon-governance-light.svg#gh-light-mode-only">
+      <img width="36" height="36" alt="" src="assets/icon-governance-dark.svg#gh-dark-mode-only">
+      <br><br>
+      <strong>AI governance</strong>
+      <br><br>
+      I put ownership, risk, and controls in place so AI use stays accountable.
+      <br><br>
+    </td>
+  </tr>
+</table>
 
-**Areas of focus:**
-- AI/ML Strategy & Implementation
-- Generative AI & Large Language Models
-- Data Science & Analytics
+<h2 align="center">How I work</h2>
 
-## Technical Expertise
+<p align="center">I work with the executives who own the decision, and with the team that will run the system. I stay through implementation.</p>
 
-**Languages & ML**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+<h2 align="center">Get in touch</h2>
 
-**Data Engineering**
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
+<p align="center">If you are setting an AI agenda, or taking a pilot into production, message me.</p>
 
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/eyadsibai)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/eyadsibai)
+<p align="center">
+  <a href="https://linkedin.com/in/eyadsibai#gh-light-mode-only"><img height="44" alt="Message me on LinkedIn" src="assets/btn-linkedin-light.svg#gh-light-mode-only"></a>
+  <a href="https://linkedin.com/in/eyadsibai#gh-dark-mode-only"><img height="44" alt="Message me on LinkedIn" src="assets/btn-linkedin-dark.svg#gh-dark-mode-only"></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/eyadsibai#gh-light-mode-only"><img height="44" alt="I also post on X" src="assets/btn-x-light.svg#gh-light-mode-only"></a>
+  <a href="https://x.com/eyadsibai#gh-dark-mode-only"><img height="44" alt="I also post on X" src="assets/btn-x-dark.svg#gh-dark-mode-only"></a>
+</p>
