@@ -13,12 +13,6 @@ I'm Eyad Sibai. I advise independently.
 
 I work with the executives who own the decision and the team that will run the system, and I stay through implementation.
 
-## Background
-
-About 16 years in data and AI, starting at Saudi Aramco in 2011. An MSc in Finance keeps the technical choices tied to how the business decides and spends. I completed Strategies for Accountable AI at Wharton Executive Education.
-
-I work in Python, SQL, Spark, and Databricks, on AWS and GCP.
-
 ## Get in touch
 
 Setting an AI agenda, or taking a pilot into production? [Message me on LinkedIn](https://linkedin.com/in/eyadsibai).
