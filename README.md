@@ -63,7 +63,9 @@
 <p align="center">If you are setting an AI agenda, or taking a pilot into production, message me.</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/eyadsibai"><img height="44" alt="Message me on LinkedIn" src="assets/btn-linkedin-light.svg#gh-light-mode-only"><img height="44" alt="Message me on LinkedIn" src="assets/btn-linkedin-dark.svg#gh-dark-mode-only"></a>
+  <a href="https://linkedin.com/in/eyadsibai#gh-light-mode-only"><img height="44" alt="Message me on LinkedIn" src="assets/btn-linkedin-light.svg#gh-light-mode-only"></a>
+  <a href="https://linkedin.com/in/eyadsibai#gh-dark-mode-only"><img height="44" alt="Message me on LinkedIn" src="assets/btn-linkedin-dark.svg#gh-dark-mode-only"></a>
   &nbsp;&nbsp;
-  <a href="https://x.com/eyadsibai"><img height="44" alt="I also post on X" src="assets/btn-x-light.svg#gh-light-mode-only"><img height="44" alt="I also post on X" src="assets/btn-x-dark.svg#gh-dark-mode-only"></a>
+  <a href="https://x.com/eyadsibai#gh-light-mode-only"><img height="44" alt="I also post on X" src="assets/btn-x-light.svg#gh-light-mode-only"></a>
+  <a href="https://x.com/eyadsibai#gh-dark-mode-only"><img height="44" alt="I also post on X" src="assets/btn-x-dark.svg#gh-dark-mode-only"></a>
 </p>
