@@ -3,17 +3,7 @@
   <img width="880" alt="Eyad Sibai. Optimizing Data Powering AI." src="assets/banner-dark.svg#gh-dark-mode-only">
 </p>
 
-<p align="center">
-  <img width="880" alt="" src="assets/pattern-light.svg#gh-light-mode-only">
-  <img width="880" alt="" src="assets/pattern-dark.svg#gh-dark-mode-only">
-</p>
-
 <p align="center">I'm Eyad Sibai, an AI consultant and advisor to leadership teams.<br>I start from the business problem, and I use data, machine learning, and AI to solve it.</p>
-
-<p align="center">
-  <img width="28" alt="" src="assets/logo-mark-navy.svg#gh-light-mode-only">
-  <img width="28" alt="" src="assets/logo-mark-teal.svg#gh-dark-mode-only">
-</p>
 
 <h2 align="center">How I can help</h2>
 
@@ -103,6 +93,7 @@
 </p>
 
 <p align="center">
-  <img width="168" alt="Eyad Sibai. إياد السباعي" src="assets/logo-bilingual-navy.svg#gh-light-mode-only">
-  <img width="168" alt="Eyad Sibai. إياد السباعي" src="assets/logo-bilingual-teal.svg#gh-dark-mode-only">
+  <br>
+  <img width="88" alt="Eyad Sibai. إياد السباعي" src="assets/logo-bilingual-navy.svg#gh-light-mode-only">
+  <img width="88" alt="Eyad Sibai. إياد السباعي" src="assets/logo-bilingual-teal.svg#gh-dark-mode-only">
 </p>
