@@ -80,6 +80,29 @@
 
 <p align="center">I work with the executives who own the decision, and with the team that will run the system. I stay through implementation.</p>
 
+<h2 align="center">What I build</h2>
+
+<p align="center">I still write the code. Some of it is open source.</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <br>
+      <strong><a href="https://github.com/eyadsibai/brute-force-plotter">brute-force-plotter</a></strong>
+      <br><br>
+      Plots a whole dataset in one pass, so you look at the data before you decide what to ask of it. Python.
+      <br><br>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <br>
+      <strong><a href="https://github.com/eyadsibai/beam-tv">beam-tv</a></strong>
+      <br><br>
+      Turns your computer into the remote for the TVs and speakers at home. Go, for Linux and macOS.
+      <br><br>
+    </td>
+  </tr>
+</table>
+
 <h2 align="center">Get in touch</h2>
 
 <p align="center">If you are setting an AI agenda, or taking a pilot into production, message me.</p>
