@@ -5,14 +5,14 @@
 
 <p align="center">I'm Eyad Sibai, an AI consultant and advisor to leadership teams.<br>I start from the business problem, and I use data, machine learning, and AI to solve it.</p>
 
-<h2 align="center">How I can help</h2>
+<h3 align="center">How I can help</h3>
 
 <table>
   <tr>
     <td align="center" width="50%" valign="top">
       <br>
-      <img width="36" height="36" alt="" src="assets/icon-problem-light.svg#gh-light-mode-only">
-      <img width="36" height="36" alt="" src="assets/icon-problem-dark.svg#gh-dark-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-problem-light.svg#gh-light-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-problem-dark.svg#gh-dark-mode-only">
       <br><br>
       <strong>The business problem</strong>
       <br><br>
@@ -21,8 +21,8 @@
     </td>
     <td align="center" width="50%" valign="top">
       <br>
-      <img width="36" height="36" alt="" src="assets/icon-roadmap-light.svg#gh-light-mode-only">
-      <img width="36" height="36" alt="" src="assets/icon-roadmap-dark.svg#gh-dark-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-roadmap-light.svg#gh-light-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-roadmap-dark.svg#gh-dark-mode-only">
       <br><br>
       <strong>AI strategy and roadmap</strong>
       <br><br>
@@ -33,8 +33,8 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <br>
-      <img width="36" height="36" alt="" src="assets/icon-ml-light.svg#gh-light-mode-only">
-      <img width="36" height="36" alt="" src="assets/icon-ml-dark.svg#gh-dark-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-ml-light.svg#gh-light-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-ml-dark.svg#gh-dark-mode-only">
       <br><br>
       <strong>Machine learning</strong>
       <br><br>
@@ -43,8 +43,8 @@
     </td>
     <td align="center" width="50%" valign="top">
       <br>
-      <img width="36" height="36" alt="" src="assets/icon-engineering-light.svg#gh-light-mode-only">
-      <img width="36" height="36" alt="" src="assets/icon-engineering-dark.svg#gh-dark-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-engineering-light.svg#gh-light-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-engineering-dark.svg#gh-dark-mode-only">
       <br><br>
       <strong>AI engineering</strong>
       <br><br>
@@ -55,8 +55,8 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <br>
-      <img width="36" height="36" alt="" src="assets/icon-platform-light.svg#gh-light-mode-only">
-      <img width="36" height="36" alt="" src="assets/icon-platform-dark.svg#gh-dark-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-platform-light.svg#gh-light-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-platform-dark.svg#gh-dark-mode-only">
       <br><br>
       <strong>Data platforms</strong>
       <br><br>
@@ -65,8 +65,8 @@
     </td>
     <td align="center" width="50%" valign="top">
       <br>
-      <img width="36" height="36" alt="" src="assets/icon-governance-light.svg#gh-light-mode-only">
-      <img width="36" height="36" alt="" src="assets/icon-governance-dark.svg#gh-dark-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-governance-light.svg#gh-light-mode-only">
+      <img width="56" height="56" alt="" src="assets/icon-governance-dark.svg#gh-dark-mode-only">
       <br><br>
       <strong>AI governance</strong>
       <br><br>
@@ -76,11 +76,11 @@
   </tr>
 </table>
 
-<h2 align="center">How I work</h2>
+<h3 align="center">How I work</h3>
 
 <p align="center">I work with the executives who own the decision, and with the team that will run the system. I stay through implementation.</p>
 
-<h2 align="center">Get in touch</h2>
+<h3 align="center">Get in touch</h3>
 
 <p align="center">If you are setting an AI agenda, or taking a pilot into production, message me.</p>
 
@@ -90,4 +90,10 @@
   &nbsp;&nbsp;
   <a href="https://x.com/eyadsibai#gh-light-mode-only"><img height="44" alt="I also post on X" src="assets/btn-x-light.svg#gh-light-mode-only"></a>
   <a href="https://x.com/eyadsibai#gh-dark-mode-only"><img height="44" alt="I also post on X" src="assets/btn-x-dark.svg#gh-dark-mode-only"></a>
+</p>
+
+<p align="center">
+  <br>
+  <img width="88" alt="Eyad Sibai. إياد السباعي" src="assets/logo-bilingual-navy.svg#gh-light-mode-only">
+  <img width="88" alt="Eyad Sibai. إياد السباعي" src="assets/logo-bilingual-teal.svg#gh-dark-mode-only">
 </p>
