@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
-  <circle cx="18" cy="18" r="10" fill="none" stroke="#0c1d35" stroke-width="1.6"/>
-  <circle cx="18" cy="18" r="4.2" fill="none" stroke="#0c1d35" stroke-width="1.6"/>
-  <circle cx="18" cy="18" r="1.6" fill="#0c1d35"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0c1d35"/>
+  <g transform="translate(14 14)">
+  <circle cx="18" cy="18" r="10" fill="none" stroke="#a9ebed" stroke-width="1.6"/>
+  <circle cx="18" cy="18" r="4.2" fill="none" stroke="#a9ebed" stroke-width="1.6"/>
+  <circle cx="18" cy="18" r="1.6" fill="#a9ebed"/>
+  </g>
 </svg>
