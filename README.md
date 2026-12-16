@@ -95,9 +95,25 @@
     </td>
     <td align="center" width="50%" valign="top">
       <br>
+      <strong><a href="https://github.com/eyadsibai/ltk">ltk</a></strong>
+      <br><br>
+      Skills, commands, agents, and hooks that extend Claude Code for day-to-day engineering work.
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <br>
       <strong><a href="https://github.com/eyadsibai/beam-tv">beam-tv</a></strong>
       <br><br>
       Turns your computer into the remote for the TVs and speakers at home. Go, for Linux and macOS.
+      <br><br>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <br>
+      <strong>Upstream contributions</strong>
+      <br><br>
+      Merged work in <a href="https://github.com/dask/dask">Dask</a>, Yandex's <a href="https://github.com/yandex/rep">REP</a>, Google's <a href="https://github.com/googledatalab/pydatalab">pydatalab</a>, and <a href="https://github.com/RGF-team/rgf">RGF</a>.
       <br><br>
     </td>
   </tr>
